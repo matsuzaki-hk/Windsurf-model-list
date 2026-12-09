@@ -1,6 +1,6 @@
 # Windsurf Self-serve モデル一覧
 
-**取得日時**: 2026-12-08 10:45:08
+**取得日時**: 2026-12-09 10:59:44
 
 **取得元**: [https://docs.windsurf.com/windsurf/models](https://docs.windsurf.com/windsurf/models)
 
@@ -9,8 +9,6 @@
 ## 無料モデル
 | モデル名 | 入力 (100万トークン) | キャッシュ入力 (100万トークン) | 出力 (100万トークン) |
 |---------|---------------------|---------------------------|---------------------|
-| SWE-2.1 Medium | — | — | — |
-| SWE-2 High | — | — | — |
 
 ## 有料モデル (Self-serve)
 | モデル名 | 入力 (100万トークン) | キャッシュ入力 (100万トークン) | 出力 (100万トークン) |
@@ -26,11 +24,14 @@
 | GLM-5.3 High | $1.40 | $0.26 | — |
 | GLM-5.3 Low | $1.40 | $0.26 | — |
 | GLM-5.3 Max | $1.40 | $0.26 | — |
+| GPT-6.2 Astra Medium Thinking† | $8.00 | $0.40 | $10.00 |
 | GPT-6 Astra Medium Thinking† | $10.00 | $1.00 | $12.50 |
 | GPT-6 Luna Medium Thinking† | $0.10 | $0.01 | $0.125 |
 | GPT-6 Sol Medium Thinking† | $2.00 | $0.20 | $2.50 |
 | Kimi K3.1 Pro Max | $2.00 | $0.20 | — |
+| SWE-2.1 Medium | $0.50 | $0.05 | — |
 | SWE-2 Flash Medium | $0.075 | $0.0075 | $0.09375 |
+| SWE-2 High | $0.50 | $0.05 | — |
 | Claude Fable 5 High | $10.00 | $1.00 | $12.50 |
 | Claude Fable 5 Low | $10.00 | $1.00 | $12.50 |
 | Claude Fable 5 Max | $10.00 | $1.00 | $12.50 |
@@ -144,18 +145,18 @@
 | GPT-5.6 Luna No Thinking Fast† | $0.40 | $0.04 | $0.50 |
 | GPT-5.6 Luna XHigh Thinking† | $0.20 | $0.02 | $0.25 |
 | GPT-5.6 Luna XHigh Thinking Fast† | $0.40 | $0.04 | $0.50 |
-| GPT-5.6 Sol High Thinking† | $4.00 | $0.40 | $5.00 |
-| GPT-5.6 Sol High Thinking Fast† | $8.00 | $0.80 | $10.00 |
-| GPT-5.6 Sol Low Thinking† | $4.00 | $0.40 | $5.00 |
-| GPT-5.6 Sol Low Thinking Fast† | $8.00 | $0.80 | $10.00 |
-| GPT-5.6 Sol Max Thinking† | $4.00 | $0.40 | $5.00 |
-| GPT-5.6 Sol Max Thinking Fast† | $8.00 | $0.80 | $10.00 |
-| GPT-5.6 Sol Medium Thinking† | $4.00 | $0.40 | $5.00 |
-| GPT-5.6 Sol Medium Thinking Fast† | $8.00 | $0.80 | $10.00 |
-| GPT-5.6 Sol No Thinking† | $4.00 | $0.40 | $5.00 |
-| GPT-5.6 Sol No Thinking Fast† | $8.00 | $0.80 | $10.00 |
-| GPT-5.6 Sol XHigh Thinking† | $4.00 | $0.40 | $5.00 |
-| GPT-5.6 Sol XHigh Thinking Fast† | $8.00 | $0.80 | $10.00 |
+| GPT-5.6 Sol High Thinking† | $5.00 | $0.50 | $6.25 |
+| GPT-5.6 Sol High Thinking Fast† | $10.00 | $1.00 | $12.50 |
+| GPT-5.6 Sol Low Thinking† | $5.00 | $0.50 | $6.25 |
+| GPT-5.6 Sol Low Thinking Fast† | $10.00 | $1.00 | $12.50 |
+| GPT-5.6 Sol Max Thinking† | $5.00 | $0.50 | $6.25 |
+| GPT-5.6 Sol Max Thinking Fast† | $10.00 | $1.00 | $12.50 |
+| GPT-5.6 Sol Medium Thinking† | $5.00 | $0.50 | $6.25 |
+| GPT-5.6 Sol Medium Thinking Fast† | $10.00 | $1.00 | $12.50 |
+| GPT-5.6 Sol No Thinking† | $5.00 | $0.50 | $6.25 |
+| GPT-5.6 Sol No Thinking Fast† | $10.00 | $1.00 | $12.50 |
+| GPT-5.6 Sol XHigh Thinking† | $5.00 | $0.50 | $6.25 |
+| GPT-5.6 Sol XHigh Thinking Fast† | $10.00 | $1.00 | $12.50 |
 | GPT-5.6 Terra High Thinking† | $2.00 | $0.20 | $2.50 |
 | GPT-5.6 Terra High Thinking Fast† | $4.00 | $0.40 | $5.00 |
 | GPT-5.6 Terra Low Thinking† | $2.00 | $0.20 | $2.50 |
@@ -188,6 +189,25 @@
 | GPT-6.1 Terra Medium Thinking Fast† | $2.00 | $0.10 | $2.50 |
 | GPT-6.1 Terra XHigh Thinking† | $1.00 | $0.05 | $1.25 |
 | GPT-6.1 Terra XHigh Thinking Fast† | $2.00 | $0.10 | $2.50 |
+| GPT-6.2 Astra High Thinking Fast† | $16.00 | $0.80 | $20.00 |
+| GPT-6.2 Astra High Thinking† | $8.00 | $0.40 | $10.00 |
+| GPT-6.2 Astra Low Thinking Fast† | $16.00 | $0.80 | $20.00 |
+| GPT-6.2 Astra Low Thinking† | $8.00 | $0.40 | $10.00 |
+| GPT-6.2 Astra Max Thinking Fast† | $16.00 | $0.80 | $20.00 |
+| GPT-6.2 Astra Max Thinking† | $8.00 | $0.40 | $10.00 |
+| GPT-6.2 Astra Medium Thinking Fast† | $16.00 | $0.80 | $20.00 |
+| GPT-6.2 Astra XHigh Thinking Fast† | $16.00 | $0.80 | $20.00 |
+| GPT-6.2 Astra XHigh Thinking† | $8.00 | $0.40 | $10.00 |
+| GPT-6.2 Sol High Thinking Fast† | $4.00 | $0.20 | $5.00 |
+| GPT-6.2 Sol High Thinking† | $2.00 | $0.10 | $2.50 |
+| GPT-6.2 Sol Low Thinking Fast† | $4.00 | $0.20 | $5.00 |
+| GPT-6.2 Sol Low Thinking† | $2.00 | $0.10 | $2.50 |
+| GPT-6.2 Sol Max Thinking Fast† | $4.00 | $0.20 | $5.00 |
+| GPT-6.2 Sol Max Thinking† | $2.00 | $0.10 | $2.50 |
+| GPT-6.2 Sol Medium Thinking Fast† | $4.00 | $0.20 | $5.00 |
+| GPT-6.2 Sol Medium Thinking† | $2.00 | $0.10 | $2.50 |
+| GPT-6.2 Sol XHigh Thinking Fast† | $4.00 | $0.20 | $5.00 |
+| GPT-6.2 Sol XHigh Thinking† | $2.00 | $0.10 | $2.50 |
 | GPT-6 Astra High Thinking† | $10.00 | $1.00 | $12.50 |
 | GPT-6 Astra High Thinking Fast† | $20.00 | $2.00 | $25.00 |
 | GPT-6 Astra Low Thinking† | $10.00 | $1.00 | $12.50 |

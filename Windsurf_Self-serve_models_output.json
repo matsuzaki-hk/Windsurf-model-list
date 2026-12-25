@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "fetch_datetime": "2026-12-24 05:50:10",
+    "fetch_datetime": "2026-12-25 05:40:40",
     "source_url": "https://docs.windsurf.com/windsurf/models"
   },
   "data": {
@@ -67,6 +67,24 @@
       },
       {
         "model": "GLM-5.3 Max",
+        "input_cost": "$1.40",
+        "cache_input_cost": "$0.26",
+        "output_cost": "—"
+      },
+      {
+        "model": "GLM-5.4 High",
+        "input_cost": "$1.40",
+        "cache_input_cost": "$0.26",
+        "output_cost": "—"
+      },
+      {
+        "model": "GLM-5.4 Low",
+        "input_cost": "$1.40",
+        "cache_input_cost": "$0.26",
+        "output_cost": "—"
+      },
+      {
+        "model": "GLM-5.4 Max",
         "input_cost": "$1.40",
         "cache_input_cost": "$0.26",
         "output_cost": "—"
@@ -157,6 +175,24 @@
       },
       {
         "model": "GLM-5.3 Max",
+        "input_cost": "$1.40",
+        "cache_input_cost": "$0.26",
+        "output_cost": "—"
+      },
+      {
+        "model": "GLM-5.4 High",
+        "input_cost": "$1.40",
+        "cache_input_cost": "$0.26",
+        "output_cost": "—"
+      },
+      {
+        "model": "GLM-5.4 Low",
+        "input_cost": "$1.40",
+        "cache_input_cost": "$0.26",
+        "output_cost": "—"
+      },
+      {
+        "model": "GLM-5.4 Max",
         "input_cost": "$1.40",
         "cache_input_cost": "$0.26",
         "output_cost": "—"
@@ -741,6 +777,24 @@
       },
       {
         "model": "GLM-5.3 Max",
+        "input_cost": "$1.40",
+        "cache_input_cost": "$0.26",
+        "output_cost": "—"
+      },
+      {
+        "model": "GLM-5.4 High",
+        "input_cost": "$1.40",
+        "cache_input_cost": "$0.26",
+        "output_cost": "—"
+      },
+      {
+        "model": "GLM-5.4 Low",
+        "input_cost": "$1.40",
+        "cache_input_cost": "$0.26",
+        "output_cost": "—"
+      },
+      {
+        "model": "GLM-5.4 Max",
         "input_cost": "$1.40",
         "cache_input_cost": "$0.26",
         "output_cost": "—"
@@ -1672,6 +1726,24 @@
         "output_cost": "—"
       },
       {
+        "model": "GLM-5.4 High",
+        "input_cost": "$1.40",
+        "cache_input_cost": "$0.26",
+        "output_cost": "—"
+      },
+      {
+        "model": "GLM-5.4 Low",
+        "input_cost": "$1.40",
+        "cache_input_cost": "$0.26",
+        "output_cost": "—"
+      },
+      {
+        "model": "GLM-5.4 Max",
+        "input_cost": "$1.40",
+        "cache_input_cost": "$0.26",
+        "output_cost": "—"
+      },
+      {
         "model": "GPT-6.2 Astra Medium Thinking†",
         "input_cost": "$8.00",
         "cache_input_cost": "$0.40",
@@ -1903,6 +1975,24 @@
       },
       {
         "model": "GLM-5.3 Max",
+        "input_cost": "$1.40",
+        "cache_input_cost": "$0.26",
+        "output_cost": "—"
+      },
+      {
+        "model": "GLM-5.4 High",
+        "input_cost": "$1.40",
+        "cache_input_cost": "$0.26",
+        "output_cost": "—"
+      },
+      {
+        "model": "GLM-5.4 Low",
+        "input_cost": "$1.40",
+        "cache_input_cost": "$0.26",
+        "output_cost": "—"
+      },
+      {
+        "model": "GLM-5.4 Max",
         "input_cost": "$1.40",
         "cache_input_cost": "$0.26",
         "output_cost": "—"

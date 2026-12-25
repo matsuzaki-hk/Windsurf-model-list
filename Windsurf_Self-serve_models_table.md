@@ -1,6 +1,6 @@
 # Windsurf Self-serve モデル一覧
 
-**取得日時**: 2026-12-24 05:50:10
+**取得日時**: 2026-12-25 05:40:40
 
 **取得元**: [https://docs.windsurf.com/windsurf/models](https://docs.windsurf.com/windsurf/models)
 
@@ -24,6 +24,9 @@
 | GLM-5.3 High | $1.40 | $0.26 | — |
 | GLM-5.3 Low | $1.40 | $0.26 | — |
 | GLM-5.3 Max | $1.40 | $0.26 | — |
+| GLM-5.4 High | $1.40 | $0.26 | — |
+| GLM-5.4 Low | $1.40 | $0.26 | — |
+| GLM-5.4 Max | $1.40 | $0.26 | — |
 | GPT-6.2 Astra Medium Thinking† | $8.00 | $0.40 | $10.00 |
 | GPT-6 Astra Medium Thinking† | $10.00 | $1.00 | $12.50 |
 | GPT-6 Luna Medium Thinking† | $0.10 | $0.01 | $0.125 |
